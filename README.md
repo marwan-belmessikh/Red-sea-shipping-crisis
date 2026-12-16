@@ -28,19 +28,19 @@ fell the most (X%). Cumulative lost revenue comes to around USD X bn since
 November 2023.
 
 Suez vs Cape, daily transits:
-![](fig1_suez_vs_cape.png)
+![](figures/fig1_suez_vs_cape.png)
 
 All three chokepoints, indexed to the 2023 pre-crisis average:
-![](fig2_chokepoints_index.png)
+![](figures/fig2_chokepoints_index.png)
 
 Change at Suez by vessel type:
-![](fig3_suez_by_type.png)
+![](figures/fig3_suez_by_type.png)
 
 Number of vessels vs tonnage at Suez:
-![](fig4_suez_vessels_tonnage.png)
+![](figures/fig4_suez_vessels_tonnage.png)
 
 Cumulative lost revenue:
-![](fig5_suez_cumulative_loss.png)
+![](figures/fig5_suez_cumulative_loss.png)
 
 ## Caveats
 
