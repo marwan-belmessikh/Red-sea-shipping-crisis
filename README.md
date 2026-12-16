@@ -22,10 +22,15 @@ the average toll per ton.
 
 ## Results
 
-Suez transits dropped by about 42% while traffic around the Cape went up by
-about 70%, so ships were rerouted rather than trade disappearing. Container ships
-fell the most (X%). Cumulative lost revenue comes to around USD X bn since
-November 2023.
+Between November 2023 and the end of 2024, daily Suez transits were about 42%
+below their pre-crisis level, while traffic around the Cape went up by about 70%,
+so ships were rerouted rather than trade disappearing. Ro-Ro ships fell the most
+(about 75%), followed by container ships (about 52%).
+
+Egypt lost an estimated USD 5bn+ a year in canal revenue, or around USD 16bn in
+total since November 2023. The loss is larger than the 42% drop in transits
+suggests, because the ships that left were bigger than average and tolls depend
+on size.
 
 Suez vs Cape, daily transits:
 ![](figures/fig1_suez_vs_cape.png)
